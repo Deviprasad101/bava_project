@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>DJ Enterprises - Tax Invoice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="toolbar" aria-label="Invoice actions">
+    <div class="toolbar-title">
+      <strong>Invoice controls</strong>
+      <span id="saveStatus" role="status">Reference layout loaded</span>
+    </div>
+    <div class="toolbar-actions">
+      <button id="editButton" type="button">Edit Invoice</button>
+      <button id="addItemButton" type="button">Add Item</button>
+      <button id="removeItemButton" type="button">Remove Item</button>
+      <button id="saveButton" type="button">Save Invoice</button>
+      <button id="resetButton" type="button">Reset Invoice</button>
+      <button id="printButton" type="button">Print Invoice</button>
+      <button id="pdfButton" type="button">Download PDF</button>
+    </div>
+  </aside>
+
+  <main class="invoice-viewport">
+    <article id="invoicePage" class="invoice-page" aria-label="Editable tax invoice">
+      <div class="paper-lines" aria-hidden="true">
+        <!-- Exact 0.72pt vector rules copied from the reference PDF. -->
+        <i data-pdf-rect="424.03 446.95 .72 305.81"></i>
+        <i data-pdf-rect="461.50 264.53 .72 147.14"></i>
+        <i data-pdf-rect="424.03 264.53 .72 158.90"></i>
+        <i data-pdf-rect="424.03 229.22 .72 11.76"></i>
+        <i data-pdf-rect="461.50 229.22 .72 23.544"></i>
+        <i data-pdf-rect="336.67 264.53 .72 158.90"></i>
+        <i data-pdf-rect="17.04 111.62 .72 665.38"></i>
+        <i data-pdf-rect="563.16 111.62 .71997 664.66"></i>
+        <i data-pdf-rect="261.77 264.53 .72 488.23"></i>
+        <i data-pdf-rect="424.03 205.70 .72 11.76"></i>
+        <i data-pdf-rect="45.12 264.53 .72 158.90"></i>
+        <i data-pdf-rect="164.30 264.53 .72 158.90"></i>
+        <i data-pdf-rect="201.77 264.53 .72 158.90"></i>
+        <i data-pdf-rect="239.21 264.53 .72 158.90"></i>
+        <i data-pdf-rect="299.21 264.53 .72 158.90"></i>
+        <i data-pdf-rect="336.67 170.42 .72 35.28"></i>
+        <i data-pdf-rect="500.02 193.94 .72 229.49"></i>
+        <i data-pdf-rect="374.11 205.70 .72 205.97"></i>
+        <i data-pdf-rect="461.50 193.94 .72 23.52"></i>
+
+        <i data-pdf-rect="17.76 776.28 546.12 .72"></i>
+        <i data-pdf-rect="17.76 752.76 546.12 .72"></i>
+        <i data-pdf-rect="17.76 741.00 546.12 .71999"></i>
+        <i data-pdf-rect="424.75 705.70 139.13 .72"></i>
+        <i data-pdf-rect="424.75 658.66 139.13 .72"></i>
+        <i data-pdf-rect="17.76 599.86 406.99 .71999"></i>
+        <i data-pdf-rect="424.75 576.34 139.13 .72"></i>
+        <i data-pdf-rect="424.75 529.27 139.13 .72"></i>
+        <i data-pdf-rect="424.75 482.23 139.13 .71997"></i>
+        <i data-pdf-rect="17.76 446.95 546.12 .72"></i>
+        <i data-pdf-rect="17.76 435.19 244.73 .72"></i>
+        <i data-pdf-rect="17.76 423.43 546.12 .72"></i>
+        <i data-pdf-rect="337.39 411.67 163.34 .72"></i>
+        <i data-pdf-rect="17.76 399.89 546.12 .72"></i>
+        <i data-pdf-rect="17.76 383.21 546.12 .72"></i>
+        <i data-pdf-rect="17.76 371.45 546.12 .72"></i>
+        <i data-pdf-rect="17.76 359.69 546.12 .72"></i>
+        <i data-pdf-rect="17.76 347.93 546.12 .72"></i>
+        <i data-pdf-rect="17.76 336.17 546.12 .72"></i>
+        <i data-pdf-rect="17.76 324.41 546.12 .72"></i>
+        <i data-pdf-rect="17.76 312.65 546.12 .72003"></i>
+        <i data-pdf-rect="17.76 300.89 546.12 .72003"></i>
+        <i data-pdf-rect="17.76 289.13 546.12 .71997"></i>
+        <i data-pdf-rect="17.76 277.37 546.12 .71997"></i>
+        <i data-pdf-rect="17.76 265.61 546.12 .72003"></i>
+        <i data-pdf-rect="17.76 264.53 546.12 .72003"></i>
+        <i data-pdf-rect="17.76 252.77 546.12 .71997"></i>
+        <i data-pdf-rect="17.76 240.98 546.12 .72003"></i>
+        <i data-pdf-rect="17.76 229.22 546.12 .71997"></i>
+        <i data-pdf-rect="17.76 217.46 546.12 .71997"></i>
+        <i data-pdf-rect="17.76 205.70 546.12 .71997"></i>
+        <i data-pdf-rect="17.76 193.94 546.12 .72003"></i>
+        <i data-pdf-rect="17.76 170.42 546.12 .72003"></i>
+        <i data-pdf-rect="17.76 111.62 546.12 .72003"></i>
+      </div>
+
+      <img class="pdf-rect logo" data-pdf-rect="16.92 739.26 51.427 34.356" src="assets/gem-logo.png" alt="Government e Marketplace logo">
+
+      <section class="invoice-content">
+        <div class="pdf-text fs612 bold red" data-pdf-x="275.54" data-pdf-y="755.88">
+          <span class="page-field" data-key="seller.company" data-sync="company">DJ ENTERPRISES</span>
+        </div>
+        <div class="pdf-text fs612 bold red" data-pdf-x="433.22" data-pdf-y="755.88">
+          <span class="page-field" data-key="invoice.title">TAX INVOICE</span>
+        </div>
+
+        <div class="pdf-text fs912" data-pdf-x="19.08" data-pdf-y="732.36">Trader :</div>
+        <div class="pdf-text fs912 bold" data-pdf-x="19.08" data-pdf-y="720.60">
+          <span class="page-field" data-key="seller.company" data-sync="company">DJ ENTERPRISES</span>
+        </div>
+        <div class="pdf-text fs912" data-pdf-x="19.08" data-pdf-y="708.82">
+          <span class="page-field" data-key="seller.address1">NO:16A NETHAJI AVENUE ROAD,</span>
+        </div>
+        <div class="pdf-text fs912" data-pdf-x="19.08" data-pdf-y="697.06">
+          <span class="page-field" data-key="seller.address2">NERKUNDRAM,</span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="19.08" data-pdf-y="673.54">
+          <span>City:</span><span class="page-field" data-key="seller.city">CHENNAI-600107</span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="19.08" data-pdf-y="661.78">
+          <span>State:</span><span class="page-field" data-key="seller.state">TAMIL NADU</span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="19.08" data-pdf-y="650.02">
+          <span>State code:</span><span class="page-field" data-key="seller.stateCode">33</span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="19.08" data-pdf-y="638.26">
+          <span>Country:</span><span class="page-field" data-key="seller.country">INDIA</span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="19.08" data-pdf-y="626.50">
+          <span>GSTIN NO:</span><span class="page-field" data-key="seller.gstin">33GYPPS8040PIZF</span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="19.08" data-pdf-y="614.74">
+          <span>PHONE:</span><span class="page-field" data-key="seller.phone">9688570292</span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="19.08" data-pdf-y="602.98">
+          <span>EMAIL ID:</span><span class="page-field" data-key="seller.email">deswaja@gmail.com</span>
+        </div>
+
+        <div class="pdf-text fs912 bold" data-pdf-x="115.82" data-pdf-y="591.22">Bank details:</div>
+        <div class="pdf-text fs912 bold compound" data-pdf-x="19.08" data-pdf-y="579.46">
+          <span>ACCOUNT NAME:</span><span class="page-field" data-key="bank.accountName" data-sync="company">DJ ENTERPRISES</span>
+        </div>
+        <div class="pdf-text fs912 bold compound" data-pdf-x="19.08" data-pdf-y="567.70">
+          <span>Bank Name: </span><span class="page-field" data-key="bank.bankName">STATE BANK OF INDIA</span>
+        </div>
+        <div class="pdf-text fs912 bold compound" data-pdf-x="19.08" data-pdf-y="555.91">
+          <span>A/C NO:</span><span class="page-field" data-key="bank.accountNumber">41746884940</span>
+        </div>
+        <div class="pdf-text fs912 bold compound" data-pdf-x="19.08" data-pdf-y="544.15">
+          <span>IFSC:</span><span class="page-field" data-key="bank.ifsc">SBIN0010674</span>
+        </div>
+        <div class="pdf-text fs912 bold compound" data-pdf-x="19.08" data-pdf-y="532.39">
+          <span>Branch:</span><span class="page-field" data-key="bank.branch">ATNK&amp;K AREA</span>
+        </div>
+        <div class="pdf-text fs912 bold compound" data-pdf-x="19.08" data-pdf-y="520.63">
+          <span>PAN NO:</span><span class="page-field" data-key="bank.pan">GYPPS8040P</span>
+        </div>
+
+        <div class="pdf-text fs912 bold" data-pdf-x="263.81" data-pdf-y="732.36">Consigned</div>
+        <div class="pdf-text fs84 bold" data-pdf-x="263.69" data-pdf-y="720.60">
+          <span class="page-field" data-key="consignee.name">THE OFFICER COMMANDING</span>
+        </div>
+        <div class="pdf-text fs84 bold" data-pdf-x="263.69" data-pdf-y="708.82">
+          <span class="page-field" data-key="consignee.address1">STATION HEAD QUARTERS</span>
+        </div>
+        <div class="pdf-text fs84 bold" data-pdf-x="263.69" data-pdf-y="697.06">
+          <span class="page-field" data-key="consignee.address2">FORT ST GEORGE</span>
+        </div>
+        <div class="pdf-text fs912 bold" data-pdf-x="263.81" data-pdf-y="685.30">
+          <span class="page-field" data-key="consignee.city">CHENNAI</span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="263.81" data-pdf-y="661.78">
+          <span>State:</span><span class="page-field" data-key="consignee.state">Tamilnadu</span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="263.81" data-pdf-y="650.02">
+          <span>State code:</span><span class="page-field" data-key="consignee.stateCode">33</span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="263.81" data-pdf-y="638.26">
+          <span>Country:</span><span class="page-field" data-key="consignee.country">INDIA</span>
+        </div>
+        <div class="pdf-text fs912 bold compound" data-pdf-x="263.81" data-pdf-y="626.50">
+          <span>ZIP CODE-</span><span class="page-field" data-key="consignee.zip">600009</span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="263.81" data-pdf-y="614.74">
+          <span>PHONE:</span><span class="page-field blank-field" data-key="consignee.phone"></span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="263.81" data-pdf-y="602.98">
+          <span>EMAIL ID:</span><span class="page-field blank-field" data-key="consignee.email"></span>
+        </div>
+        <div class="pdf-text fs912" data-pdf-x="263.81" data-pdf-y="591.22">
+          <span>GSTIN</span><span class="page-field blank-field" data-key="consignee.gstin"></span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="263.81" data-pdf-y="579.46">
+          <span>DELIVERY DETAILS:</span><span class="page-field blank-field" data-key="consignee.deliveryDetails"></span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="263.81" data-pdf-y="508.87">
+          <span>State:</span><span class="page-field" data-key="delivery.state">Tamilnadu</span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="263.81" data-pdf-y="497.11">
+          <span>State code:</span><span class="page-field" data-key="delivery.stateCode">33</span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="263.81" data-pdf-y="485.35">
+          <span>Country:</span><span class="page-field" data-key="delivery.country">INDIA</span>
+        </div>
+        <div class="pdf-text fs912 bold compound" data-pdf-x="263.81" data-pdf-y="473.59">
+          <span>ZIP CODE-</span><span class="page-field" data-key="delivery.zip">600009</span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="263.81" data-pdf-y="461.83">
+          <span>PHONE:</span><span class="page-field blank-field" data-key="delivery.phone"></span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="263.81" data-pdf-y="450.07">
+          <span>EMAIL ID:</span><span class="page-field blank-field" data-key="delivery.email"></span>
+        </div>
+
+        <div class="pdf-text fs84 compound" data-pdf-x="425.95" data-pdf-y="732.36">
+          <span>INVOICE NO:</span><span class="page-field" data-key="invoice.number">DJ/26-27/038</span>
+        </div>
+        <div class="pdf-text fs84 compound" data-pdf-x="425.95" data-pdf-y="720.60">
+          <span>INVOICE DATE:</span><span class="page-field" data-key="invoice.date">16/DEC/2026</span>
+        </div>
+        <div class="pdf-text fs756 compound" data-pdf-x="425.83" data-pdf-y="685.30">
+          <span>GR NUMBER:</span><span class="page-field blank-field" data-key="transport.grNumber"></span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="426.07" data-pdf-y="673.54">
+          <span>GR DATE:</span><span class="page-field blank-field" data-key="transport.grDate"></span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="426.07" data-pdf-y="650.02">
+          <span>TRPT 1:</span><span class="page-field blank-field" data-key="transport.trpt1"></span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="426.07" data-pdf-y="638.26">
+          <span>TRPT 2:</span><span class="page-field blank-field" data-key="transport.trpt2"></span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="426.07" data-pdf-y="626.50">
+          <span>TRANSPORTER GSIN:</span><span class="page-field blank-field" data-key="transport.gstin"></span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="426.07" data-pdf-y="614.74">
+          <span>DRIVER NAME:</span><span class="page-field blank-field" data-key="transport.driverName"></span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="426.07" data-pdf-y="602.98">
+          <span>DRIVER MOBILE:</span><span class="page-field blank-field" data-key="transport.driverMobile"></span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="426.07" data-pdf-y="591.22">
+          <span>VH NO:</span><span class="page-field blank-field" data-key="transport.vehicleNumber"></span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="426.07" data-pdf-y="555.91">
+          <span>E-WAY BILL NO:</span><span class="page-field blank-field" data-key="transport.eWayBill"></span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="426.07" data-pdf-y="544.15">
+          <span>E-BILL DATE:</span><span class="page-field blank-field" data-key="transport.eBillDate"></span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="426.07" data-pdf-y="473.59">
+          <span>PLACE OF SUPPLY: </span><span class="page-field" data-key="supply.place">CHENNAI</span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="426.07" data-pdf-y="461.83">
+          <span>STATE NAME&nbsp; : </span><span class="page-field" data-key="supply.state">TAMIL NADU</span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="426.07" data-pdf-y="450.07">
+          <span>STATE CODE:</span><span class="page-field" data-key="supply.stateCode">33</span>
+        </div>
+
+        <div class="pdf-text fs912" data-pdf-x="19.08" data-pdf-y="438.31">
+          <span>PO NO.&amp;DATE</span><span class="page-field blank-field" data-key="invoice.purchaseOrder"></span>
+        </div>
+
+        <div class="pdf-text fs912" data-pdf-x="20.28" data-pdf-y="403.03">SR.NO</div>
+        <div class="pdf-text fs912" data-pdf-x="69.12" data-pdf-y="403.03">ITEM DESCRIPTION</div>
+        <div class="pdf-text fs912" data-pdf-x="176.54" data-pdf-y="403.03">A/U</div>
+        <div class="pdf-text fs912" data-pdf-x="211.01" data-pdf-y="403.03">HSNC</div>
+        <div class="pdf-text fs912" data-pdf-x="243.77" data-pdf-y="403.03">QTY</div>
+        <div class="pdf-text fs912" data-pdf-x="271.73" data-pdf-y="403.03">RATE</div>
+        <div class="pdf-text fs912" data-pdf-x="302.09" data-pdf-y="414.91">TAXABLE</div>
+        <div class="pdf-text fs912" data-pdf-x="306.65" data-pdf-y="403.03">VALVE</div>
+        <div class="pdf-text fs912" data-pdf-x="371.23" data-pdf-y="414.79">CGST</div>
+        <div class="pdf-text fs912" data-pdf-x="453.58" data-pdf-y="415.27">SGST</div>
+        <div class="pdf-text fs912" data-pdf-x="352.75" data-pdf-y="403.03">%</div>
+        <div class="pdf-text fs912" data-pdf-x="389.23" data-pdf-y="403.03">Value</div>
+        <div class="pdf-text fs912" data-pdf-x="440.38" data-pdf-y="403.03">%</div>
+        <div class="pdf-text fs912" data-pdf-x="471.46" data-pdf-y="403.03">Valve</div>
+        <div class="pdf-text fs912" data-pdf-x="520.42" data-pdf-y="403.03">TOTAL</div>
+        <div id="productRows" aria-label="Invoice products"></div>
+
+        <div class="pdf-text fs912" data-pdf-x="19.08" data-pdf-y="244.10">Total Amount (In words)</div>
+        <div id="amountWords" class="pdf-text fs912 bold" data-pdf-x="19.08" data-pdf-y="232.34">Rupees TwentyTwo Thousand Five Hundred&nbsp; Only</div>
+        <div class="pdf-text fs912" data-pdf-x="376.15" data-pdf-y="244.10">CGST VALUE:</div>
+        <div id="cgstTotal" class="pdf-text fs912" data-pdf-x="531.46" data-pdf-y="244.10">1716.10</div>
+        <div class="pdf-text fs912" data-pdf-x="376.15" data-pdf-y="232.34">SGST VALUE:</div>
+        <div id="sgstTotal" class="pdf-text fs912" data-pdf-x="531.46" data-pdf-y="232.34">1716.10</div>
+        <div id="taxableTotal" class="pdf-text fs912" data-pdf-x="538.42" data-pdf-y="220.58">22500</div>
+        <div class="pdf-text fs912" data-pdf-x="376.15" data-pdf-y="208.82">ROUND OFF:</div>
+        <div id="roundOff" class="pdf-text fs912 page-field" data-key="invoice.roundOff" data-pdf-x="557.16" data-pdf-y="208.82">0</div>
+        <div class="pdf-text fs912 bold" data-pdf-x="338.71" data-pdf-y="197.06">TOTAL INVOICE VALUE:</div>
+        <div class="pdf-text fs84 bold" data-pdf-x="504.70" data-pdf-y="197.06">&#8377;</div>
+        <div id="invoiceTotal" class="pdf-text fs84 bold" data-pdf-x="526.18" data-pdf-y="197.06">22,500.00</div>
+
+        <div class="pdf-text fs912" data-pdf-x="19.08" data-pdf-y="197.06">Declaration</div>
+        <div class="pdf-text fs912" data-pdf-x="19.08" data-pdf-y="185.30">
+          <span class="page-field" data-key="footer.declarationOne">We declare that this invoice shows the actual price of the</span>
+        </div>
+        <div class="pdf-text fs912" data-pdf-x="19.08" data-pdf-y="173.54">
+          <span class="page-field" data-key="footer.declarationTwo">goods described and that all particulars are true and correct</span>
+        </div>
+        <div class="pdf-text fs84 bold compound" data-pdf-x="18.96" data-pdf-y="161.78">
+          <span>MSME NO:</span><span class="page-field" data-key="footer.msme">UDYAM-TN-02-0171351</span>
+        </div>
+        <div class="pdf-text fs912 compound" data-pdf-x="426.07" data-pdf-y="173.54">
+          <span>For </span><span class="page-field" data-key="seller.company" data-sync="company">DJ ENTERPRISES</span>
+        </div>
+        <div class="pdf-text fs912" data-pdf-x="478.54" data-pdf-y="138.26">
+          <span class="page-field" data-key="footer.signatory">(Authorised Signatory)</span>
+        </div>
+        <div class="pdf-text fs912" data-pdf-x="225.89" data-pdf-y="114.74">This is a Computer Generated invoice</div>
+      </section>
+    </article>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

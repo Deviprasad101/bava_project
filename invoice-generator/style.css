@@ -1,0 +1,331 @@
+:root {
+  --paper-width: 595.32pt;
+  --paper-height: 841.92pt;
+  --ink: #000;
+  --paper: #fff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background: #e9e9e9;
+  color: var(--ink);
+  font-family: Calibri, Arial, sans-serif;
+}
+
+.toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 58px;
+  padding: 10px 18px;
+  color: #fff;
+  background: #202020;
+  font-family: Arial, sans-serif;
+}
+
+.toolbar-title {
+  display: grid;
+  gap: 2px;
+  white-space: nowrap;
+}
+
+.toolbar-title strong {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.toolbar-title span {
+  color: #d8d8d8;
+  font-size: 12px;
+}
+
+.toolbar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 7px;
+}
+
+.toolbar button {
+  min-height: 32px;
+  padding: 6px 11px;
+  border: 1px solid #7a7a7a;
+  border-radius: 2px;
+  color: #fff;
+  background: #303030;
+  cursor: pointer;
+  font: 600 12px/1 Arial, sans-serif;
+}
+
+.toolbar button:hover,
+.toolbar button:focus-visible {
+  border-color: #fff;
+  background: #474747;
+}
+
+.toolbar button:disabled {
+  border-color: #555;
+  color: #989898;
+  background: #292929;
+  cursor: not-allowed;
+}
+
+#editButton {
+  border-color: #bb2222;
+  background: #861313;
+}
+
+.invoice-viewport {
+  display: flex;
+  justify-content: center;
+  overflow: auto;
+  padding: 22px;
+}
+
+.invoice-page {
+  position: relative;
+  flex: 0 0 auto;
+  width: var(--paper-width);
+  height: var(--paper-height);
+  overflow: hidden;
+  background: var(--paper);
+  color: var(--ink);
+  isolation: isolate;
+}
+
+.paper-lines,
+.invoice-content {
+  position: absolute;
+  inset: 0;
+}
+
+.paper-lines {
+  z-index: 4;
+  pointer-events: none;
+}
+
+.paper-lines i,
+.pdf-rect {
+  position: absolute;
+  display: block;
+}
+
+.paper-lines i {
+  background: #000;
+}
+
+.logo {
+  z-index: 2;
+  object-fit: fill;
+}
+
+.invoice-content {
+  z-index: 2;
+}
+
+.pdf-text {
+  position: absolute;
+  z-index: 2;
+  margin: 0;
+  padding: 0;
+  transform: translateY(-0.78em);
+  color: #000;
+  font-family: Calibri, Arial, sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.fs912 {
+  font-size: 9.12pt;
+}
+
+.fs84 {
+  font-size: 8.4pt;
+}
+
+.fs756 {
+  font-size: 7.56pt;
+}
+
+.fs72 {
+  font-family: Arial, sans-serif;
+  font-size: 7.2pt;
+}
+
+.fs612 {
+  font-size: 6.12pt;
+}
+
+.bold {
+  font-weight: 700;
+}
+
+.red {
+  color: #f00;
+}
+
+.compound {
+  display: block;
+}
+
+.page-field,
+.product-field {
+  border: 0;
+  outline: 0;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+  line-height: inherit;
+  text-decoration: none;
+}
+
+.page-field {
+  cursor: default;
+}
+
+.blank-field:empty {
+  display: inline-block;
+  min-width: 42pt;
+}
+
+.invoice-page.editing .page-field,
+.invoice-page.editing .product-field,
+.invoice-page.editing .manual-field,
+.invoice-page.editing .pdf-text {
+  cursor: text;
+}
+
+.invoice-page.editing .page-field:focus,
+.invoice-page.editing .product-field:focus,
+.invoice-page.editing .manual-field:focus,
+.invoice-page.editing .pdf-text:focus {
+  outline: 0;
+}
+
+#productRows {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.product-field {
+  position: absolute;
+  display: block;
+  overflow: hidden;
+  transform: translateY(-0.78em);
+  white-space: nowrap;
+  pointer-events: auto;
+}
+
+.product-field.description {
+  padding-left: 1.56pt;
+  font-family: "Microsoft Sans Serif", Arial, sans-serif;
+  font-size: 7.56pt;
+  text-align: left;
+}
+
+.product-field.unit {
+  padding-left: 1.68pt;
+  font-size: 9.12pt;
+  text-align: left;
+}
+
+.product-field.number {
+  padding-right: 1.1pt;
+  text-align: right;
+}
+
+.product-field.serial {
+  font-size: 9.12pt;
+  text-align: center;
+}
+
+.product-field.rate,
+.product-field.taxable {
+  font-size: 7.56pt;
+}
+
+.product-field.total {
+  font-family: Arial, sans-serif;
+  font-size: 7.2pt;
+}
+
+.invoice-page.editing .product-field.selected {
+  outline: 0.45pt dotted #555;
+  outline-offset: -0.45pt;
+}
+
+@media (max-width: 720px) {
+  .toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .toolbar-actions {
+    justify-content: flex-start;
+  }
+
+  .invoice-viewport {
+    justify-content: flex-start;
+    padding: 12px;
+  }
+}
+
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+@media print {
+  html,
+  body {
+    width: 210mm;
+    height: 297mm;
+    margin: 0;
+    overflow: hidden;
+    background: #fff;
+  }
+
+  .toolbar {
+    display: none !important;
+  }
+
+  .invoice-viewport {
+    display: block;
+    width: 210mm;
+    height: 297mm;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+
+  .invoice-page {
+    width: 210mm;
+    height: 297mm;
+    margin: 0;
+    break-inside: avoid;
+    page-break-after: avoid;
+  }
+
+  .invoice-page.editing .product-field.selected {
+    outline: 0;
+  }
+}
