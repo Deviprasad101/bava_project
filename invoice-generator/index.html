@@ -9,18 +9,21 @@
 </head>
 <body>
   <aside class="toolbar" aria-label="Invoice actions">
-    <div class="toolbar-title">
-      <strong>Invoice controls</strong>
-      <span id="saveStatus" role="status">Reference layout loaded</span>
-    </div>
-    <div class="toolbar-actions">
-      <button id="editButton" type="button">Edit Invoice</button>
-      <button id="addItemButton" type="button">Add Item</button>
-      <button id="removeItemButton" type="button">Remove Item</button>
-      <button id="saveButton" type="button">Save Invoice</button>
-      <button id="resetButton" type="button">Reset Invoice</button>
-      <button id="printButton" type="button">Print Invoice</button>
-      <button id="pdfButton" type="button">Download PDF</button>
+    <div class="toolbar-inner">
+      <div class="toolbar-title">
+        <span class="toolbar-kicker">DJ ENTERPRISES</span>
+        <strong>Invoice workspace</strong>
+        <span id="saveStatus" role="status">Reference layout loaded</span>
+      </div>
+      <div class="toolbar-actions">
+        <button id="editButton" type="button">Edit Invoice</button>
+        <button id="addItemButton" class="action-add" type="button">Add Item</button>
+        <button id="removeItemButton" class="action-danger" type="button">Remove Item</button>
+        <button id="saveButton" class="action-save" type="button">Save Invoice</button>
+        <button id="resetButton" class="action-danger" type="button">Reset Invoice</button>
+        <button id="printButton" class="action-output" type="button">Print Invoice</button>
+        <button id="pdfButton" class="action-output" type="button">Download PDF</button>
+      </div>
     </div>
   </aside>
 
